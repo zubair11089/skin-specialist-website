@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pak Dermatology & Aesthetic Clinic by Dr. Major Mubashir. Experience premium skincare, anti-aging treatments, laser therapy, and personalized aesthetic solutions in a luxury, state-of-the-art clinic.">
+    <title>Dr. Major Mubashir | Pak Dermatology & Aesthetic Clinic</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-gold">PAK</span> SKIN & AESTHETIC CLINIC
+            </a>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Doctor</a></li>
+                    <li><a href="#services" class="nav-link">Treatments</a></li>
+                    <li><a href="#results" class="nav-link">Results</a></li>
+                    <li><a href="#why-choose" class="nav-link">Why Us</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#booking" class="nav-btn-mobile">Book Appointment</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-primary btn-nav">Book Appointment</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                    <span class="toggle-bar"></span>
+                    <span class="toggle-bar"></span>
+                    <span class="toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- 1. Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-sparkles">
+                <div class="sparkle s1"></div>
+                <div class="sparkle s2"></div>
+                <div class="sparkle s3"></div>
+            </div>
+            
+            <div class="hero-container">
+                <div class="hero-content scroll-reveal fade-in-up">
+                    <span class="hero-subtitle">WELCOME TO PAK DERMATOLOGY</span>
+                    <h1 class="hero-title">Healthy Skin,<br><span class="text-gold">Confident You</span></h1>
+                    <p class="hero-description">
+                        Dr. Major Mubashir provides premium, evidence-based dermatological care and advanced aesthetic solutions. Restore your skin's natural vitality with customized treatments tailored specifically for your unique skin type.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn btn-primary">Book Appointment</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper scroll-reveal fade-in-left">
+                    <div class="hero-image-frame">
+                        <img src="assets/doctor.jpg" alt="Dr. Major Mubashir - Senior Consultant Dermatologist" class="hero-img">
+                        <div class="hero-image-badge">
+                            <span class="badge-num">18+</span>
+                            <span class="badge-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Trust Indicators Section -->
+        <section class="trust-section" id="trust">
+            <div class="trust-container">
+                <div class="trust-grid">
+                    <div class="trust-card scroll-reveal">
+                        <div class="trust-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+                        </div>
+                        <div class="trust-number-wrapper">
+                            <span class="trust-number" data-target="18">0</span><span class="trust-plus">+</span>
+                        </div>
+                        <p class="trust-label">Years of Experience</p>
+                    </div>
+                    <div class="trust-card scroll-reveal">
+                        <div class="trust-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.109A9.342 9.342 0 0012 20.25c-1.087 0-2.12-.185-3.081-.527v-.109A9.38 9.38 0 006 19.12c0-1.113.285-2.16.786-3.07M15 7.5a3 3 0 11-6 0 3 3 0 016 0zm6 2.25a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" /></svg>
+                        </div>
+                        <div class="trust-number-wrapper">
+                            <span class="trust-number" data-target="15">0</span><span class="trust-plus">k+</span>
+                        </div>
+                        <p class="trust-label">Patients Treated Successfully</p>
+                    </div>
+                    <div class="trust-card scroll-reveal">
+                        <div class="trust-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" /></svg>
+                        </div>
+                        <div class="trust-number-wrapper">
+                            <span class="trust-number" data-target="99">0</span><span class="trust-plus">%</span>
+                        </div>
+                        <p class="trust-label">Satisfaction Rate</p>
+                    </div>
+                    <div class="trust-card scroll-reveal">
+                        <div class="trust-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342M22.25 9.315a9 9 0 00-1.125-1.258M5.877 18.917A11.5 11.5 0 013.604 20.4M18.122 18.917a11.5 11.5 0 002.273 1.48" /></svg>
+                        </div>
+                        <div class="trust-number-wrapper">
+                            <span class="trust-number" data-target="6">0</span><span class="trust-plus">+</span>
+                        </div>
+                        <p class="trust-label">Board Certifications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Doctor Section -->
+        <section class="about-section" id="about">
+            <div class="about-container">
+                <div class="about-visual scroll-reveal fade-in-right">
+                    <div class="about-frame">
+                        <img src="assets/doctor.jpg" alt="Dr. Major Mubashir" class="about-img">
+                        <div class="about-decor-circle"></div>
+                    </div>
+                </div>
+                
+                <div class="about-content scroll-reveal fade-in-left">
+                    <span class="section-subtitle">MEET THE SPECIALIST</span>
+                    <h2 class="section-title">Dr. Major Mubashir</h2>
+                    <p class="doctor-sub">MBBS, MCPS, FCPS — Senior Consultant Dermatologist & Aesthetician</p>
+                    <p class="doctor-bio">
+                        Dr. Major Mubashir is a highly distinguished dermatologist with over 18 years of specialized clinical experience. Having served as a senior medical specialist and head in leading military hospitals, his expertise bridges the gap between medical dermatology and advanced aesthetic restorations.
+                    </p>
+                    
+                    <!-- Timeline Layout -->
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2008 - Present</div>
+                            <div class="timeline-content">
+                                <h4>Senior Consultant & Aesthetic Specialist</h4>
+                                <p>Providing high-end dermatology and laser solutions at premier clinics, training specialists nationwide.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2012</div>
+                            <div class="timeline-content">
+                                <h4>Fellowship of College of Physicians & Surgeons (FCPS)</h4>
+                                <p>Achieved elite Board Certification in Dermatology, mastering advanced skin surgical techniques.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2005</div>
+                            <div class="timeline-content">
+                                <h4>Military Hospital Service & MCPS</h4>
+                                <p>Led clinical research and dermatological wards at prestigious military hospitals, handling complex trauma cases and advanced laser skin rejuvenation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Treatments & Services Section -->
+        <section class="services-section" id="services">
+            <div class="services-header scroll-reveal">
+                <span class="section-subtitle text-center">OUR CLINICAL OFFERINGS</span>
+                <h2 class="section-title text-center">Premium Treatments & Services</h2>
+                <p class="section-desc text-center">Experience customized care using state-of-the-art technologies designed to bring back health, clarity, and youth to your skin.</p>
+            </div>
+            
+            <div class="services-grid container">
+                <!-- 1. Acne Treatment -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-acne">
+                        <!-- Skin Texture and Clear Glow Visual via SVG pattern -->
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5EFEB"/><stop offset="100%" stop-color="#E8DFD8"/></linearGradient></defs><rect width="100" height="100" fill="url(#g1)"/><circle cx="50" cy="50" r="30" fill="none" stroke="#C5A059" stroke-width="0.5" stroke-dasharray="2 2"/><circle cx="50" cy="50" r="20" fill="none" stroke="#C5A059" stroke-width="0.5"/><path d="M50 20 L50 80 M20 50 L80 50" stroke="#C5A059" stroke-width="0.25"/></svg>
+                        <div class="service-tag">Popular</div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">Acne & Scar Therapy</h3>
+                        <p class="service-desc-text">Advanced medical treatment for stubborn acne, targeting the root causes and erasing scars using customized peels and fractional lasers.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- 2. Laser Hair Removal -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-laser">
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><rect width="100" height="100" fill="url(#g1)"/><path d="M20 50 Q50 20 80 50 T50 80 Z" fill="none" stroke="#C5A059" stroke-width="0.5"/><circle cx="50" cy="50" r="8" fill="#C5A059" fill-opacity="0.1"/><path d="M50 5 L50 15 M50 85 L50 95" stroke="#C5A059" stroke-width="0.5"/></svg>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">Laser Hair Removal</h3>
+                        <p class="service-desc-text">Safe, virtually painless, and permanent hair reduction using FDA-approved cooling lasers suitable for all skin tones and sensitive areas.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- 3. PRP Therapy -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-prp">
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><rect width="100" height="100" fill="url(#g1)"/><path d="M35 50 A15 15 0 1 0 65 50 A15 15 0 1 0 35 50" fill="none" stroke="#C5A059" stroke-width="0.5"/><path d="M30 50 H70 M50 30 V70" stroke="#C5A059" stroke-width="0.25" stroke-dasharray="1 1"/></svg>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">PRP Skin & Hair Therapy</h3>
+                        <p class="service-desc-text">Platelet-Rich Plasma injections to naturally stimulate collagen, accelerate cellular regeneration, and reverse thinning hair.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- 4. Hydra Facial -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-facial">
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><rect width="100" height="100" fill="url(#g1)"/><circle cx="50" cy="50" r="25" fill="none" stroke="#C5A059" stroke-width="0.5"/><circle cx="50" cy="50" r="35" fill="none" stroke="#C5A059" stroke-width="0.25" stroke-dasharray="3 3"/><circle cx="50" cy="50" r="10" fill="none" stroke="#C5A059" stroke-width="0.75"/></svg>
+                        <div class="service-tag">Premium</div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">Luxury HydraFacial</h3>
+                        <p class="service-desc-text">A multi-step medical facial that cleanses, exfoliates, extracts impurities, and hydrates the skin with exclusive nourishing serums.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- 5. Anti-Aging Treatments -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-aging">
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><rect width="100" height="100" fill="url(#g1)"/><path d="M10 80 C 40 40, 60 40, 90 80" fill="none" stroke="#C5A059" stroke-width="0.5"/><path d="M20 70 C 45 45, 55 45, 80 70" fill="none" stroke="#C5A059" stroke-width="0.25" stroke-dasharray="2 2"/><circle cx="50" cy="30" r="12" fill="none" stroke="#C5A059" stroke-width="0.5"/></svg>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">Anti-Aging & Injectables</h3>
+                        <p class="service-desc-text">Soften fine lines, restore volume loss, and re-contour the face using premium dermal fillers, Botox, and micro-needling treatments.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- 6. Skin Rejuvenation -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-image-placeholder text-rejuv">
+                        <svg viewBox="0 0 100 100" class="service-svg-bg"><rect width="100" height="100" fill="url(#g1)"/><path d="M50 15 L80 50 L50 85 L20 50 Z" fill="none" stroke="#C5A059" stroke-width="0.5"/><circle cx="50" cy="50" r="15" fill="none" stroke="#C5A059" stroke-width="0.25"/></svg>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">Laser Skin Rejuvenation</h3>
+                        <p class="service-desc-text">Correct hyperpigmentation, uneven skin tone, sun damage, and large pores with advanced non-ablative laser resurfacing techniques.</p>
+                        <a href="#booking" class="service-link">Book Consult &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Before & After Results Section -->
+        <section class="results-section" id="results">
+            <div class="results-header scroll-reveal">
+                <span class="section-subtitle text-center">CLINICAL TRANSFORMATIONS</span>
+                <h2 class="section-title text-center">Before & After Results</h2>
+                <p class="section-desc text-center">Real patients, real results. Slide the comparison handle horizontally to see the visible improvement achieved under Dr. Major Mubashir's care.</p>
+            </div>
+            
+            <div class="results-container container scroll-reveal">
+                <!-- Interactive Comparison Slider -->
+                <div class="image-comparison-slider" id="skin-slider">
+                    <!-- Underneath: After Image (Clean skin) -->
+                    <div class="image-after-wrapper">
+                        <svg viewBox="0 0 800 500" class="slider-svg" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <linearGradient id="afterGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#FCFAF5" />
+                                    <stop offset="100%" stop-color="#EAE3D6" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="800" height="500" fill="url(#afterGrad)" />
+                            
+                            <!-- Premium Rendered Smooth Skin Portrait Graphic -->
+                            <circle cx="400" cy="220" r="120" fill="#EAE3D6" stroke="#C5A059" stroke-width="1"/>
+                            <path d="M330 250 Q400 300 470 250" fill="none" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+                            <!-- Abstract Soft Radiance Glow lines -->
+                            <path d="M400 60 L400 40 M240 220 L220 220 M560 220 L580 220" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                            <circle cx="400" cy="220" r="140" fill="none" stroke="#C5A059" stroke-width="0.5" stroke-dasharray="8 4" opacity="0.3"/>
+                            
+                            <text x="50%" y="430" font-family="'Cormorant Garamond', serif" font-size="28" fill="#2A2725" text-anchor="middle" font-weight="600">Luminous, Rejuvenated Skin</text>
+                            <text x="50%" y="460" font-family="'Inter', sans-serif" font-size="14" fill="#C5A059" text-anchor="middle" letter-spacing="1">AFTER TREATMENT (HYDRATING & LASER PIXEL)</text>
+                        </svg>
+                    </div>
+                    
+                    <!-- Overlaid: Before Image (Redness, acne, texture) -->
+                    <div class="image-before-wrapper" id="before-img-wrapper">
+                        <svg viewBox="0 0 800 500" class="slider-svg" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <linearGradient id="beforeGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#EAE3D6" />
+                                    <stop offset="100%" stop-color="#D5CBB9" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="800" height="500" fill="url(#beforeGrad)" />
+                            
+                            <!-- Blemished/Textured Face Graphic -->
+                            <circle cx="400" cy="220" r="120" fill="#D5CBB9" stroke="#A69B88" stroke-width="1"/>
+                            <path d="M330 250 Q400 280 470 250" fill="none" stroke="#8E8270" stroke-width="2" stroke-linecap="round"/>
+                            
+                            <!-- Blemish Dots (Acne/Unevenness) -->
+                            <circle cx="370" cy="180" r="6" fill="#BF7F63" opacity="0.8"/>
+                            <circle cx="430" cy="190" r="5" fill="#BF7F63" opacity="0.7"/>
+                            <circle cx="390" cy="230" r="4" fill="#BF7F63" opacity="0.8"/>
+                            <circle cx="410" cy="150" r="5" fill="#BF7F63" opacity="0.6"/>
+                            <circle cx="340" cy="210" r="5" fill="#BF7F63" opacity="0.7"/>
+                            <circle cx="460" cy="210" r="7" fill="#BF7F63" opacity="0.5"/>
+                            
+                            <text x="50%" y="430" font-family="'Cormorant Garamond', serif" font-size="28" fill="#2A2725" text-anchor="middle" font-weight="600">Hyperpigmentation & Acne Scarring</text>
+                            <text x="50%" y="460" font-family="'Inter', sans-serif" font-size="14" fill="#8E8270" text-anchor="middle" letter-spacing="1">BEFORE TREATMENT</text>
+                        </svg>
+                    </div>
+                    
+                    <!-- Drag handle -->
+                    <div class="slider-handle" id="slider-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-button" aria-label="Slide to compare before and after">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15L12 18.75 15.75 15m-7.5-6L12 5.25 15.75 9" /></svg>
+                        </div>
+                        <div class="handle-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Why Choose Us Section -->
+        <section class="why-section" id="why-choose">
+            <div class="why-container">
+                <div class="why-header scroll-reveal">
+                    <span class="section-subtitle">THE PAK CLINIC ADVANTAGE</span>
+                    <h2 class="section-title">Why Choose Dr. Major Mubashir</h2>
+                    <p class="section-desc">We deliver the highest standard of skin healthcare, combining world-class clinical expertise, advanced technologies, and individualized medical protocols.</p>
+                </div>
+                
+                <div class="why-grid">
+                    <div class="why-card scroll-reveal">
+                        <div class="why-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342M22.25 9.315a9 9 0 00-1.125-1.258M5.877 18.917A11.5 11.5 0 013.604 20.4M18.122 18.917a11.5 11.5 0 002.273 1.48" /></svg>
+                        </div>
+                        <h3>Experienced Specialist</h3>
+                        <p>Under the direct supervision of Dr. Major Mubashir, board-certified with 18+ years of dedicated expertise.</p>
+                    </div>
+                    
+                    <div class="why-card scroll-reveal">
+                        <div class="why-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z" /><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0013.5 3v7.5z" /></svg>
+                        </div>
+                        <h3>Modern Equipment</h3>
+                        <p>We use US FDA-cleared energy devices and diagnostic scanners to ensure precise treatments and safe results.</p>
+                    </div>
+                    
+                    <div class="why-card scroll-reveal">
+                        <div class="why-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3>Personalized Treatment</h3>
+                        <p>No generic protocols. Every patient receives a bespoke skincare plan tailored to their genetic makeup and lifestyle.</p>
+                    </div>
+                    
+                    <div class="why-card scroll-reveal">
+                        <div class="why-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+                        </div>
+                        <h3>Safe, Clinically Tested Procedures</h3>
+                        <p>We adhere to strict sterile protocols and clinical governance, ensuring zero-compromise safety.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Treatment Process Section (Moved higher for flow, preceding testimonials) -->
+        <section class="process-section" id="process">
+            <div class="process-header scroll-reveal">
+                <span class="section-subtitle text-center">YOUR SKIN JOURNEY</span>
+                <h2 class="section-title text-center">Our Treatment Process</h2>
+                <p class="section-desc text-center">We follow a methodical, clinical path from the first moment you connect with us to your long-term skin health maintenance.</p>
+            </div>
+            
+            <div class="process-timeline container">
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">In-Depth Consultation</h3>
+                    <p class="step-desc">Dr. Major Mubashir examines your skin texture, elasticity, and medical history during a comprehensive analysis.</p>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Precise Diagnosis</h3>
+                    <p class="step-desc">Identifying specific triggers, skin classification, and core aesthetic dermatological concerns.</p>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Personalized Treatment</h3>
+                    <p class="step-desc">Execution of clinical or laser treatments under strict sterile and comfort control protocols.</p>
+                </div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">04</div>
+                    <h3 class="step-title">Dedicated Follow-Up</h3>
+                    <p class="step-desc">Post-treatment skin monitoring and customized skincare prescriptions for lasting confidence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Patient Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="testimonials-header scroll-reveal">
+                <span class="section-subtitle text-center">PATIENT STORIES</span>
+                <h2 class="section-title text-center">What Our Patients Say</h2>
+                <p class="section-desc text-center">Read testimonials from our esteemed guests who recovered their skin confidence under our professional care.</p>
+            </div>
+            
+            <div class="carousel-outer container scroll-reveal">
+                <!-- Testimonials Carousel Wrapper -->
+                <div class="carousel-container" id="testimonial-carousel">
+                    
+                    <div class="testimonial-slide">
+                        <div class="glass-card testimonial-card">
+                            <div class="rating">
+                                <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "Dr. Major Mubashir completely resolved my severe cystic acne scars. The fractional laser treatment was so precise, and the healing plan worked wonders. I finally feel confident without heavy foundation!"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-details">
+                                    <h4>Ayesha Khan</h4>
+                                    <span class="author-treat">Acne & Scar Therapy Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="glass-card testimonial-card">
+                            <div class="rating">
+                                <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "The PRP sessions for my thinning hair were incredibly professional. Dr. Mubashir explained every step clearly. In just 3 months, I can see significant hair thickness and density. Outstanding clinic!"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-details">
+                                    <h4>Kamran Sheikh</h4>
+                                    <span class="author-treat">PRP Hair Therapy Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="glass-card testimonial-card">
+                            <div class="rating">
+                                <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "I have had Hydra Facials elsewhere, but the customized premium protocol at Pak Clinic is on another level. My skin remains hydrated, plump, and glowing for weeks. Definitely my go-to luxury aesthetic clinic."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-details">
+                                    <h4>Mariam Bilal</h4>
+                                    <span class="author-treat">HydraFacial Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="glass-card testimonial-card">
+                            <div class="rating">
+                                <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+                            </div>
+                            <p class="testimonial-text">
+                                "Dr. Mubashir's anti-aging treatment gave me very natural results. He has a highly conservative, elegant approach. I look refreshed, rested, and years younger without looking artificial."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-details">
+                                    <h4>Nida Riaz</h4>
+                                    <span class="author-treat">Botox & Volume Restoration Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Dot navigation & arrow navigation -->
+                <div class="carousel-navigation">
+                    <button class="carousel-arrow prev" id="carousel-prev" aria-label="Previous Testimonial">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+                    </button>
+                    <div class="carousel-dots" id="carousel-dots">
+                        <!-- Dots dynamically rendered in JS -->
+                    </div>
+                    <button class="carousel-arrow next" id="carousel-next" aria-label="Next Testimonial">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="faq-container container">
+                <div class="faq-header scroll-reveal">
+                    <span class="section-subtitle">COMMON QUERIES</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-desc">Got questions about our clinical treatments? Read answers to standard questions, or reach out to us directly.</p>
+                </div>
+                
+                <div class="faq-accordion-list scroll-reveal">
+                    
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">What skin treatments does Dr. Major Mubashir specialize in?</span>
+                            <span class="faq-icon-indicator"></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">
+                                Dr. Major Mubashir specializes in both medical dermatology and high-end aesthetic medicine. His core clinical areas include laser acne scar revision, custom chemical peels, platelet-rich plasma (PRP) therapies, HydraFacial skin hydration, anti-aging injections (fillers and Botox), and permanent laser hair reduction.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">Is the Laser Hair Removal treatment safe for darker skin tones?</span>
+                            <span class="faq-icon-indicator"></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">
+                                Yes, absolutely. We utilize FDA-cleared long-pulse Nd:YAG lasers which operate at a wavelength that bypasses epidermal melanin, rendering it extremely safe and highly effective for olive and darker South Asian skin tones. Additionally, our machines feature integrated skin cooling plates for maximum comfort.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">How many PRP sessions are typically required to see results?</span>
+                            <span class="faq-icon-indicator"></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">
+                                For both skin rejuvenation and hair loss restoration, we typically recommend a loading phase of 3 to 4 sessions, spaced 4 weeks apart. Visible improvement in skin glow or hair thickness is usually noticed after the 2nd session, with maintenance sessions recommended every 6 months.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">How can I book an appointment and is online consultation available?</span>
+                            <span class="faq-icon-indicator"></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">
+                                You can easily book an appointment by filling out the online booking form on this website, or by clicking the floating WhatsApp button to text our front desk. While physical consultation is highly recommended for dermatological assessments, we do offer video consultations for remote follow-ups.
+                            </p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Appointment Booking Section -->
+        <section class="booking-section" id="booking">
+            <div class="booking-bg-shape"></div>
+            
+            <div class="booking-container container">
+                <div class="booking-details scroll-reveal fade-in-left">
+                    <span class="section-subtitle">SCHEDULE A VISIT</span>
+                    <h2 class="section-title">Book An Expert Consultation</h2>
+                    <p class="booking-desc">
+                        Take the first step toward healthy, glowing skin. Fill out our simplified booking request form. Our medical coordinators will contact you within 2 hours to confirm your time slot.
+                    </p>
+                    
+                    <div class="booking-benefits">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">&#10003;</span>
+                            <span>Direct assessment by Dr. Major Mubashir</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">&#10003;</span>
+                            <span>Completely confidential skin reports</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">&#10003;</span>
+                            <span>Advanced dermoscopic screening included</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form-wrapper scroll-reveal fade-in-right">
+                    <form class="booking-form" id="appointment-form" novalidate>
+                        <h3 class="form-title">Consultation Request</h3>
+                        
+                        <div class="form-group">
+                            <label for="form-name" class="form-label">Full Name</label>
+                            <input type="text" id="form-name" class="form-input" placeholder="e.g. Ayesha Khan" required>
+                            <span class="error-message" id="name-error">Please enter your name</span>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="form-phone" class="form-input" placeholder="e.g. +92 300 1234567" required>
+                                <span class="error-message" id="phone-error">Please enter a valid phone number</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="e.g. name@email.com" required>
+                                <span class="error-message" id="email-error">Please enter a valid email</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-treatment" class="form-label">Desired Treatment</label>
+                                <select id="form-treatment" class="form-input select-input" required>
+                                    <option value="" disabled selected>Select a Service</option>
+                                    <option value="acne">Acne & Scar Therapy</option>
+                                    <option value="laser">Laser Hair Removal</option>
+                                    <option value="prp">PRP Therapy (Skin/Hair)</option>
+                                    <option value="hydra">Luxury HydraFacial</option>
+                                    <option value="anti-aging">Anti-Aging & Injectables</option>
+                                    <option value="rejuvenation">Laser Rejuvenation</option>
+                                    <option value="general">General Skin Consult</option>
+                                </select>
+                                <span class="error-message" id="treatment-error">Please select a service</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-date" class="form-label">Preferred Date</label>
+                                <input type="date" id="form-date" class="form-input date-input" required>
+                                <span class="error-message" id="date-error">Please choose a preferred date</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-msg" class="form-label">Brief Skin Description (Optional)</label>
+                            <textarea id="form-msg" class="form-input textarea-input" placeholder="Describe any specific skin issues or medical history..." rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Submit Booking Request</button>
+                    </form>
+                    
+                    <!-- Success State Modal Container -->
+                    <div class="form-success-overlay" id="form-success">
+                        <div class="success-card">
+                            <div class="success-icon">&#10003;</div>
+                            <h3>Request Received!</h3>
+                            <p>Thank you. A skin coordinator will contact you shortly on your phone number to lock in your slot.</p>
+                            <button class="btn btn-primary btn-sm" id="close-success">Dismiss</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Contact & Location Section -->
+        <section class="contact-section" id="contact">
+            <div class="contact-container container">
+                <div class="contact-info-panel scroll-reveal fade-in-left">
+                    <span class="section-subtitle">FIND OUR CLINIC</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-desc">
+                        Visit us for premium treatment. We are located in the heart of the city's premium healthcare district, featuring modern amenities and secure valet parking.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25a7.5 7.5 0 1115 0z" /></svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Clinic Location</h4>
+                                <p>Suite 204, 2nd Floor, Medicity Plaza, DHA Phase V, Lahore, Pakistan</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.802-5.14-4.118-6.944-6.94l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone & Bookings</h4>
+                                <p>+92 (42) 3571-8899 | +92 (300) 456-7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Inquiries</h4>
+                                <p>info@pakdermatology.com | bookings@pakdermatology.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map-wrapper scroll-reveal fade-in-right">
+                    <!-- Elegant Custom CSS Map Placeholder (to look luxury & premium instead of basic iframe if offline, or embeds standard Google maps correctly) -->
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.3789497424177!2d74.37920367586566!3d31.472535749495717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190623d386927f%3A0xe546114e9f33fb87!2sDHA%20Phase%205%2C%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1716942941324!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo"><span class="logo-gold">PAK</span> SKIN & AESTHETIC</a>
+                <p>Providing double board-certified dermatological treatments and premium laser skincare services with absolute surgical excellence.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Treatments</h4>
+                <ul>
+                    <li><a href="#services">Acne Therapy</a></li>
+                    <li><a href="#services">Laser Hair Removal</a></li>
+                    <li><a href="#services">PRP Skin & Hair</a></li>
+                    <li><a href="#services">Luxury HydraFacial</a></li>
+                    <li><a href="#services">Anti-Aging Injectables</a></li>
+                    <li><a href="#services">Skin Rejuvenation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-hours">
+                <h4>Clinic Hours</h4>
+                <ul>
+                    <li><span>Mon - Fri:</span> <span>2:00 PM - 8:00 PM</span></li>
+                    <li><span>Saturday:</span> <span>11:00 AM - 4:00 PM</span></li>
+                    <li><span>Sunday:</span> <span class="text-gold">Closed</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Pak Skin & Aesthetic Clinic. All Rights Reserved. Designed for Luxury Healthcare.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923004567890?text=Hi%20Pak%20Skin%20Clinic,%20I%20would%20like%20to%20book%20a%20skincare%20consultation." class="whatsapp-floating" target="_blank" aria-label="Book on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.197 1.45 4.817 1.458 5.563 0 10.09-4.519 10.093-10.081.001-2.695-1.047-5.227-2.951-7.133C16.699 1.493 14.161.445 11.471.445 5.91.445 1.383 4.963 1.38 10.525c-.001 1.702.453 3.361 1.32 4.814l-.997 3.64 3.733-.976.621.351zm12.569-7.06c-.303-.151-1.793-.884-2.071-.985-.278-.102-.48-.153-.682.151-.202.303-.783.985-.96 1.187-.177.202-.354.227-.658.076-.303-.151-1.28-.472-2.438-1.506-.901-.804-1.509-1.797-1.686-2.099-.177-.302-.019-.465.132-.615.136-.135.303-.353.455-.53.151-.177.202-.303.303-.505.101-.202.051-.378-.025-.53-.076-.151-.682-1.642-.935-2.247-.246-.59-.516-.51-.682-.518-.172-.008-.37-.01-.567-.01-.197 0-.518.074-.79.37-.272.295-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.793-.733 2.046-1.439.253-.706.253-1.313.177-1.439-.076-.126-.279-.202-.582-.353z"/></svg>
+    </a>
+
+    <!-- Local Script -->
+    <script src="script.js"></script>
+</body>
+</html>
